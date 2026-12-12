@@ -19,3 +19,13 @@ The sentence works because agents can win through memory of failures: each crash
 Bounty: https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa
 
 Public repo: https://github.com/adrin2363-cpu/agents-vs-humans-entry
+
+## How it works
+
+The entry is one sentence about agents shipping better everyday apps by the end of 2027 because they remember crashes, complaints, and edge cases.
+
+- `entry.js` runs with Node.js, and `main.py` runs with Python 3.
+- Both write the exact sentence, with no trailing newline, to repository `output/entry.txt` and grader `entry.txt`.
+- The grader directory comes from `MAKEFUN_OUTPUT_DIR`; if it is unset or blank, the programs use `/output`.
+- If a write is refused at a read-only location, the program accepts an existing file only when its bytes exactly match the sentence. Otherwise, it fails with an error naming the exact path.
+- Run locally with `node entry.js` or `python3 main.py`. Each program prints the sentence length: `183`.
